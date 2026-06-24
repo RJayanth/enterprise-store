@@ -1,5 +1,6 @@
 import { useCartStore } from '@store/state';
 import { Button } from '@store/ui';
+import { ROUTES } from './constants/routes';
 
 function App() {
   const { cart, clearCart } = useCartStore();
@@ -20,7 +21,7 @@ function App() {
       {cart.length === 0 ? (
         <div style={{ textAlign: 'center', padding: '40px 0' }}>
           <p style={{ color: '#6b7280', fontSize: '1.1rem' }}>Your shopping cart is currently empty.</p>
-          <a href="http://localhost:3001" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: 'bold' }}>← Back to Product Catalog</a>
+          <a href={ROUTES.HOME} style={{ color: '#2563eb', textDecoration: 'none', fontWeight: 'bold' }}>← Back to Product Catalog</a>
         </div>
       ) : (
         <div>
@@ -48,7 +49,7 @@ function App() {
           </div>
           
           <p style={{ textAlign: 'center', marginTop: '20px' }}>
-            <a href="http://localhost:3001" style={{ color: '#2563eb', textDecoration: 'none', fontSize: '0.9rem' }}>Continue Shopping</a>
+            <a href={ROUTES.HOME} style={{ color: '#2563eb', textDecoration: 'none', fontSize: '0.9rem' }}>Continue Shopping</a>
           </p>
         </div>
       )}

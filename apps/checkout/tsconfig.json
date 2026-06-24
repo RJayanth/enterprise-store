@@ -14,6 +14,8 @@
     "noEmit": true,
     "jsx": "react-jsx",
 
+    "types": ["vite/client"],
+
     /* Flag Upgrades to solve TS1259 / TS1192 */
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,

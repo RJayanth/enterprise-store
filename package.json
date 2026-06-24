@@ -7,11 +7,12 @@
     "pnpm": ">=8.0.0"
   },
   "scripts": {
-    "dev": "turbo run dev",
+    "dev": "turbo run dev & node proxy.js",
     "build": "turbo run build",
     "lint": "turbo run lint"
   },
   "devDependencies": {
+    "http-proxy": "^1.18.1",
     "turbo": "latest"
   }
 }

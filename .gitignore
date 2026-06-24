@@ -5,3 +5,4 @@ out/
 build/
 .next/
 .DS_Store
+.env.development

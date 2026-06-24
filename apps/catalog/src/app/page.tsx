@@ -35,7 +35,7 @@ export default function CatalogPage() {
             title={product.title}
             price={product.price}
             image={product.image}
-            onAddToCart={() => addToCart({ id: product.id, title: product.title, price: product.price })}
+            onAddToCart={() => addToCart({ id: product.id, title: product.title, price: product.price, image: product.image })}
           />
         ))}
       </div>
